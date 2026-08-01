@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# PDFs are large binaries — keep them out of git.
+# Exception: Test_01.pdf is kept so INSTALL.md's verification step works.
+pdfs/*.pdf
+pdfs/_fixtures/
+!pdfs/Test_01.pdf
+
+# OS / editor noise
+.DS_Store
+*.log
+
+# Personal Copilot skills (not part of this project)
+.agents/
+skills-lock.json
+
+# Personal editor settings (let teammates use their own)
+.vscode/
+
+# Secrets — never commit
+.env
+
+# Generated QA report artifacts (runtime output, may contain email content)
+bug-reports/*-bugs-*.md
+bug-reports/*-COMBINED-*.md

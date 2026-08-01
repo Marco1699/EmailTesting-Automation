@@ -1,0 +1,31 @@
+{
+  "name": "testingemaills",
+  "version": "1.0.0",
+  "description": "Email QA Automation Framework - Figma PDF Validation",
+  "main": "index.js",
+  "scripts": {
+    "qa": "npx tsx tests/run-full-qa.ts",
+    "dump": "npx tsx tests/helpers/dump-pdf.ts",
+    "qa:fast": "PDF_FILE=pdfs/Test_01.pdf npx tsx tests/run-full-qa.ts",
+    "test": "npx playwright test tests/email-qa.spec.ts --reporter=./tests/reporters/bug-reporter.ts,line",
+    "test:ui": "npx playwright test tests/email-qa.spec.ts --ui",
+    "dashboard": "npx tsx tests/helpers/generate-dashboard.ts --open"
+  },
+  "keywords": ["email", "qa", "playwright", "pdf", "figma"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3",
+    "canvas": "^3.2.3",
+    "dictionary-en": "^4.1.0",
+    "nspell": "^2.1.5",
+    "pdf-lib": "^1.17.1",
+    "pdf-to-png-converter": "^4.1.0",
+    "pdfjs-dist": "^6.0.227",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0",
+    "tsx": "^4.21.2"
+  }
+}
